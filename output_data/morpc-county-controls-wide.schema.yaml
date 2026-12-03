@@ -236,96 +236,96 @@ fields:
   - name: jobs
     type: integer
     description: 'Total jobs'
-  - name: jobscat_off
-    type: integer
-    description: 'Jobs by category - Office'
-  - name: jobscat_rtg
-    type: integer
-    description: 'Jobs by category - Retail goods'
-  - name: jobscat_rts
-    type: integer
-    description: 'Jobs by category - Retail services'
-  - name: jobscat_ind
-    type: integer
-    description: 'Jobs by category - Industrial'
-  - name: jobscat_oth
-    type: integer
-    description: 'Jobs by category - Other'
-  - name: jobsind_11
-    type: integer
-    description: 'Jobs by industry - Agriculture, forestry, fishing and hunting (NAICS 11)'
-  - name: jobsind_21
-    type: integer
-    description: 'Jobs by industry - Mining (NAICS 21)'
-  - name: jobsind_22
-    type: integer
-    description: 'Jobs by industry - Utilities (NAICS 22)'    
-  - name: jobsind_23
-    type: integer
-    description: 'Jobs by industry - Construction (NAICS 23)'    
-  - name: jobsind_31
-    type: integer
-    description: 'Jobs by industry - Manufacturing (NAICS 31)'    
-  - name: jobsind_32
-    type: integer
-    description: 'Jobs by industry - Manufacturing (NAICS 32)'    
-  - name: jobsind_33
-    type: integer
-    description: 'Jobs by industry - Manufacturing (NAICS 33)'    
-  - name: jobsind_42
-    type: integer
-    description: 'Jobs by industry - Wholesale trade (NAICS 42)'    
-  - name: jobsind_44
-    type: integer
-    description: 'Jobs by industry - Retail trade (NAICS 44)'    
-  - name: jobsind_45
-    type: integer
-    description: 'Jobs by industry - Retail trade (NAICS 45)'    
-  - name: jobsind_48
-    type: integer
-    description: 'Jobs by industry - Transportation and warehousing (NAICS 48)'    
-  - name: jobsind_49
-    type: integer
-    description: 'Jobs by industry - Transportation and warehousing (NAICS 49)'    
-  - name: jobsind_51
-    type: integer
-    description: 'Jobs by industry - Information (NAICS 51)'    
-  - name: jobsind_52
-    type: integer
-    description: 'Jobs by industry - Finance and insurance (NAICS 52)'    
-  - name: jobsind_53
-    type: integer
-    description: 'Jobs by industry - Real estate and rental and leasing (NAICS 53)'    
-  - name: jobsind_54
-    type: integer
-    description: 'Jobs by industry - Professional, scientific, and technical services (NAICS 54)'    
-  - name: jobsind_55
-    type: integer
-    description: 'Jobs by industry - Management of companies and enterprises (NAICS 55)'    
-  - name: jobsind_56
-    type: integer
-    description: 'Jobs by industry - Administrative and support and waste management services (NAICS 56)'    
-  - name: jobsind_61
-    type: integer
-    description: 'Jobs by industry - Educational services (NAICS 61)'    
-  - name: jobsind_62
-    type: integer
-    description: 'Jobs by industry - Health care and social assistance (NAICS 62)'    
-  - name: jobsind_71
-    type: integer
-    description: 'Jobs by industry - Arts, entertainment, and recreation (NAICS 71)'    
-  - name: jobsind_72
-    type: integer
-    description: 'Jobs by industry - Accommodation and food services (NAICS 72)'    
-  - name: jobsind_81
-    type: integer
-    description: 'Jobs by industry - Other services, except public administration (NAICS 81)'    
-  - name: jobsind_92
-    type: integer
-    description: 'Jobs by industry - Public administration (NAICS 92)'    
-  - name: jobsind_99
-    type: integer
-    description: 'Jobs by industry - Unclassified (NAICS 99)'    
+#  - name: jobscat_off
+#    type: integer
+#    description: 'Jobs by category - Office'
+#  - name: jobscat_rtg
+#    type: integer
+#    description: 'Jobs by category - Retail goods'
+#  - name: jobscat_rts
+#    type: integer
+#    description: 'Jobs by category - Retail services'
+#  - name: jobscat_ind
+#    type: integer
+#    description: 'Jobs by category - Industrial'
+#  - name: jobscat_oth
+#    type: integer
+#    description: 'Jobs by category - Other'
+#  - name: jobsind_11
+#    type: integer
+#    description: 'Jobs by industry - Agriculture, forestry, fishing and hunting (NAICS 11)'
+#  - name: jobsind_21
+#    type: integer
+#    description: 'Jobs by industry - Mining (NAICS 21)'
+#  - name: jobsind_22
+#    type: integer
+#    description: 'Jobs by industry - Utilities (NAICS 22)'    
+#  - name: jobsind_23
+#    type: integer
+#    description: 'Jobs by industry - Construction (NAICS 23)'    
+#  - name: jobsind_31
+#    type: integer
+#    description: 'Jobs by industry - Manufacturing (NAICS 31)'    
+#  - name: jobsind_32
+#    type: integer
+#    description: 'Jobs by industry - Manufacturing (NAICS 32)'    
+#  - name: jobsind_33
+#    type: integer
+#    description: 'Jobs by industry - Manufacturing (NAICS 33)'    
+#  - name: jobsind_42
+#    type: integer
+#    description: 'Jobs by industry - Wholesale trade (NAICS 42)'    
+#  - name: jobsind_44
+#    type: integer
+#    description: 'Jobs by industry - Retail trade (NAICS 44)'    
+#  - name: jobsind_45
+#    type: integer
+#    description: 'Jobs by industry - Retail trade (NAICS 45)'    
+#  - name: jobsind_48
+#    type: integer
+#    description: 'Jobs by industry - Transportation and warehousing (NAICS 48)'    
+#  - name: jobsind_49
+#    type: integer
+#    description: 'Jobs by industry - Transportation and warehousing (NAICS 49)'    
+#  - name: jobsind_51
+#    type: integer
+#    description: 'Jobs by industry - Information (NAICS 51)'    
+#  - name: jobsind_52
+#    type: integer
+#    description: 'Jobs by industry - Finance and insurance (NAICS 52)'    
+#  - name: jobsind_53
+#    type: integer
+#    description: 'Jobs by industry - Real estate and rental and leasing (NAICS 53)'    
+#  - name: jobsind_54
+#    type: integer
+#    description: 'Jobs by industry - Professional, scientific, and technical services (NAICS 54)'    
+#  - name: jobsind_55
+#    type: integer
+#    description: 'Jobs by industry - Management of companies and enterprises (NAICS 55)'    
+#  - name: jobsind_56
+#    type: integer
+#    description: 'Jobs by industry - Administrative and support and waste management services (NAICS 56)'    
+#  - name: jobsind_61
+#    type: integer
+#    description: 'Jobs by industry - Educational services (NAICS 61)'    
+#  - name: jobsind_62
+#    type: integer
+#    description: 'Jobs by industry - Health care and social assistance (NAICS 62)'    
+#  - name: jobsind_71
+#    type: integer
+#    description: 'Jobs by industry - Arts, entertainment, and recreation (NAICS 71)'    
+#  - name: jobsind_72
+#    type: integer
+#    description: 'Jobs by industry - Accommodation and food services (NAICS 72)'    
+#  - name: jobsind_81
+#    type: integer
+#    description: 'Jobs by industry - Other services, except public administration (NAICS 81)'    
+#  - name: jobsind_92
+#    type: integer
+#    description: 'Jobs by industry - Public administration (NAICS 92)'    
+#  - name: jobsind_99
+#    type: integer
+#    description: 'Jobs by industry - Unclassified (NAICS 99)'    
     
 primaryKey:
   - vintage_period
