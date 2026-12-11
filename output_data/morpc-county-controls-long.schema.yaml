@@ -1,0 +1,42 @@
+fields:
+  - name: vintage_period
+    type: integer
+    description: 'Unique identifier for the geography'
+  - name: vintage_period_freq
+    type: string
+    description: 'Frequency descriptor and anchor for the vintage period. Y-DEC refers to a calendar year (i.e. a year ending in December)'
+  - name: scenario
+    type: string
+    description: 'Short description of the scenario for which the projection applies'
+  - name: geoidfq
+    type: string
+    description: 'Unique identifier for the geography for which the projection applies'
+  - name: sumlevel
+    type: string
+    description: 'Code that describes the geographic summary level (geography type)'
+  - name: name
+    type: string
+    description: 'Name of the geography for which the projection applies'
+  - name: reference_period
+    type: integer
+    description: 'Year for which the projection applies. Projection is referenced to July 1 of the indicated year.'
+  - name: reference_period_freq
+    type: string
+    description: 'Frequency descriptor and anchor for the reference period. Y-JUN refers to a year ending in June.'
+  - name: variable
+    type: string
+    description: 'Name of variable'
+  - name: value
+    type: integer
+    description: 'Projected value of variable for the specified scenario/geography/year'
+    
+primaryKey:
+  - vintage_period
+  - vintage_period_freq
+  - scenario
+  - geoidfq
+  - sumlevel
+  - name
+  - reference_period
+  - reference_period_freq
+  - variable
