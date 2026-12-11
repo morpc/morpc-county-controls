@@ -7552,7 +7552,7 @@ a.anchor-link {
 <li><strong>Workers</strong> (multiply labor force by employment rate)</li>
 </ul>
 <p>Large age groups are: 17 and under, 18 to 64, 65 and over. Five-year cohorts are 0 to 4, 5 to 9, ..., 80 to 85, and 85 and over.  NAICS2 industries refers to 21 industry sectors identified by a two-digit code assigned by the Bureau of Labor Statistics.  Three of the 21 sectors are actually sector groupings (31-33, 44-45, 48-49). MORPC job categories are office, industrial, retail services, retail goods, and other.</p>
-<p>This script collects the variables, assembles them into a single standardized long-form table that is optimized for machine-readability.  A downstream workflow (morpc-county-controls-profile) produces an Excel spreadsheet intended for human-readability and various other deliverable data products.</p>
+<p>This script collects the variables, assembles them into standardized long-form and wide-form tables that are optimized for machine-readability.  A downstream workflow (morpc-county-controls-profile) produces an Excel spreadsheet intended for human-readability and various other deliverable data products.</p>
 <p>Some variables are produced by complex methods.  Those are produced by separate upstream workflows.  Other variables are produced using simple ratios or scaling factors.  Those are produced by this notebook.  The variables that are produced by this notebook are those that are bolded in the list above.</p>
 <p>This process is dependent on upstream processes. See the "Prerequisites" section below.</p>
 <p>The workflow defined herein is identified as workflow ID #23 in the <a href="https://morpc1.sharepoint.com/:x:/s/GISteam/EfC4j3HhohZCrSZzxJdyt5cBFEqVD7zHick8ZW0INqgCYA?e=0WhrAI">Data Team Master Document List</a>. References to document list identifiers are denoted by a number in brackets, e.g. [23].</p>
@@ -7689,8 +7689,8 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,756 | INFO | morpc.logs.config_logs: Log filename not specified.  Using default filename.
-2026-12-10 23:19:21,758 | INFO | morpc.logs.config_logs: Set up logging save to file "morpc-county-controls.ipynb.log", log level "info"
+<pre>2026-12-11 12:47:43,101 | INFO | morpc.logs.config_logs: Log filename not specified.  Using default filename.
+2026-12-11 12:47:43,103 | INFO | morpc.logs.config_logs: Set up logging save to file "morpc-county-controls.ipynb.log", log level "info"
 </pre>
 </div>
 </div>
@@ -7850,7 +7850,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,786 | INFO | __main__.&lt;module&gt;: Successfully loaded environment variables.
+<pre>2026-12-11 12:47:43,177 | INFO | __main__.&lt;module&gt;: Successfully loaded environment variables.
 </pre>
 </div>
 </div>
@@ -7960,7 +7960,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,819 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop.resource.yaml
+<pre>2026-12-11 12:47:43,218 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop.resource.yaml
 </pre>
 </div>
 </div>
@@ -8010,7 +8010,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,835 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop-5year.resource.yaml
+<pre>2026-12-11 12:47:43,241 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop-5year.resource.yaml
 </pre>
 </div>
 </div>
@@ -8060,7 +8060,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,850 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop-largegroups.resource.yaml
+<pre>2026-12-11 12:47:43,261 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countypop/output_data/morpc-projections-countypop-largegroups.resource.yaml
 </pre>
 </div>
 </div>
@@ -8099,7 +8099,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,858 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs.resource.yaml
+<pre>2026-12-11 12:47:43,283 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs.resource.yaml
 </pre>
 </div>
 </div>
@@ -8138,7 +8138,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,879 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs-naics2.resource.yaml
+<pre>2026-12-11 12:47:43,311 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs-naics2.resource.yaml
 </pre>
 </div>
 </div>
@@ -8177,7 +8177,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,891 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs-category.resource.yaml
+<pre>2026-12-11 12:47:43,325 | INFO | __main__.&lt;module&gt;: Resource: ../morpc-projections-countyjobs/output_data/morpc-projections-countyjobs-category.resource.yaml
 </pre>
 </div>
 </div>
@@ -8298,9 +8298,9 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,915 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-county-controls-long.csv
-2026-12-10 23:19:21,916 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-county-controls-long.schema.yaml
-2026-12-10 23:19:21,916 | INFO | __main__.&lt;module&gt;: Resource: output_data\morpc-county-controls-long.resource.yaml
+<pre>2026-12-11 12:47:43,355 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-county-controls-long.csv
+2026-12-11 12:47:43,356 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-county-controls-long.schema.yaml
+2026-12-11 12:47:43,357 | INFO | __main__.&lt;module&gt;: Resource: output_data\morpc-county-controls-long.resource.yaml
 </pre>
 </div>
 </div>
@@ -8344,9 +8344,9 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,923 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-county-controls-wide.csv
-2026-12-10 23:19:21,923 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-county-controls-wide.schema.yaml
-2026-12-10 23:19:21,923 | INFO | __main__.&lt;module&gt;: Resource: output_data\morpc-county-controls-wide.resource.yaml
+<pre>2026-12-11 12:47:43,368 | INFO | __main__.&lt;module&gt;: Data: output_data\morpc-county-controls-wide.csv
+2026-12-11 12:47:43,370 | INFO | __main__.&lt;module&gt;: Schema: output_data\morpc-county-controls-wide.schema.yaml
+2026-12-11 12:47:43,371 | INFO | __main__.&lt;module&gt;: Resource: output_data\morpc-county-controls-wide.resource.yaml
 </pre>
 </div>
 </div>
@@ -8406,17 +8406,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:21,941 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop.resource.yaml
-2026-12-10 23:19:22,338 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:22,346 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:22,350 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop.csv
-2026-12-10 23:19:22,350 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop.resource.yaml
-2026-12-10 23:19:22,350 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop.schema.yaml
-2026-12-10 23:19:22,350 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:22,350 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:22,490 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:22,490 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:22,490 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:43,382 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop.resource.yaml
+2026-12-11 12:47:44,660 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:44,660 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:44,678 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop.csv
+2026-12-11 12:47:44,679 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop.resource.yaml
+2026-12-11 12:47:44,682 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop.schema.yaml
+2026-12-11 12:47:44,683 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:44,685 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:44,823 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:44,824 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:44,829 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -8957,17 +8957,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:22,633 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop-largegroups.resource.yaml
-2026-12-10 23:19:22,652 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:22,652 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:22,658 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop-largegroups.csv
-2026-12-10 23:19:22,663 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop-largegroups.resource.yaml
-2026-12-10 23:19:22,663 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop-largegroups.schema.yaml
-2026-12-10 23:19:22,663 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:22,667 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:22,758 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:22,758 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:22,767 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:45,091 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop-largegroups.resource.yaml
+2026-12-11 12:47:45,122 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:45,127 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:45,143 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop-largegroups.csv
+2026-12-11 12:47:45,145 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop-largegroups.resource.yaml
+2026-12-11 12:47:45,148 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop-largegroups.schema.yaml
+2026-12-11 12:47:45,150 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:45,153 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:45,241 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:45,243 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:45,250 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -9892,17 +9892,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:22,950 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop-5year.resource.yaml
-2026-12-10 23:19:22,969 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:22,969 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:22,978 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop-5year.csv
-2026-12-10 23:19:22,978 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop-5year.resource.yaml
-2026-12-10 23:19:22,983 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop-5year.schema.yaml
-2026-12-10 23:19:22,983 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:22,983 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:23,384 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:23,384 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:23,409 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:45,485 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countypop\output_data\morpc-projections-countypop-5year.resource.yaml
+2026-12-11 12:47:45,500 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:45,502 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:45,508 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countypop-5year.csv
+2026-12-11 12:47:45,508 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countypop-5year.resource.yaml
+2026-12-11 12:47:45,508 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countypop-5year.schema.yaml
+2026-12-11 12:47:45,525 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:45,527 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:45,885 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:45,887 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:45,918 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -11020,17 +11020,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:23,708 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs.resource.yaml
-2026-12-10 23:19:23,726 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:23,726 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:23,735 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs.csv
-2026-12-10 23:19:23,735 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs.resource.yaml
-2026-12-10 23:19:23,735 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs.schema.yaml
-2026-12-10 23:19:23,735 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:23,735 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:23,785 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:23,785 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:23,791 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:46,146 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs.resource.yaml
+2026-12-11 12:47:46,163 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:46,165 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:46,172 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs.csv
+2026-12-11 12:47:46,173 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs.resource.yaml
+2026-12-11 12:47:46,174 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs.schema.yaml
+2026-12-11 12:47:46,175 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:46,177 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:46,212 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:46,214 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:46,218 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -11481,17 +11481,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:23,875 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs-naics2.resource.yaml
-2026-12-10 23:19:23,892 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:23,892 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:23,900 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs-naics2.csv
-2026-12-10 23:19:23,900 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs-naics2.resource.yaml
-2026-12-10 23:19:23,900 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs-naics2.schema.yaml
-2026-12-10 23:19:23,908 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:23,908 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:24,535 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:24,535 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:24,567 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:46,288 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs-naics2.resource.yaml
+2026-12-11 12:47:46,293 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:46,293 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:46,308 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs-naics2.csv
+2026-12-11 12:47:46,308 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs-naics2.resource.yaml
+2026-12-11 12:47:46,308 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs-naics2.schema.yaml
+2026-12-11 12:47:46,308 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:46,308 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:46,742 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:46,745 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:46,772 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -12251,17 +12251,17 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:24,719 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs-category.resource.yaml
-2026-12-10 23:19:24,734 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
-2026-12-10 23:19:24,734 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
-2026-12-10 23:19:24,742 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs-category.csv
-2026-12-10 23:19:24,747 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs-category.resource.yaml
-2026-12-10 23:19:24,747 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs-category.schema.yaml
-2026-12-10 23:19:24,750 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
-2026-12-10 23:19:24,750 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:24,914 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
-2026-12-10 23:19:24,914 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
-2026-12-10 23:19:24,930 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:47:46,873 | INFO | morpc.frictionless.frictionless.load_data: Loading Frictionless Resource file at location ..\morpc-projections-countyjobs\output_data\morpc-projections-countyjobs-category.resource.yaml
+2026-12-11 12:47:46,895 | INFO | morpc.frictionless.frictionless.load_data: Using schema path specified in resource file.
+2026-12-11 12:47:46,897 | INFO | morpc.frictionless.frictionless.load_data: Copying data, resource file, and schema (if applicable) to directory input_data
+2026-12-11 12:47:46,906 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Data file: input_data\morpc-projections-countyjobs-category.csv
+2026-12-11 12:47:46,907 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Resource file: input_data\morpc-projections-countyjobs-category.resource.yaml
+2026-12-11 12:47:46,908 | INFO | morpc.frictionless.frictionless.load_data: --&gt; Schema file: input_data\morpc-projections-countyjobs-category.schema.yaml
+2026-12-11 12:47:46,910 | INFO | morpc.frictionless.frictionless.load_data: Validating resource including data and schema (if applicable).
+2026-12-11 12:47:46,911 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:47:47,040 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+2026-12-11 12:47:47,041 | INFO | morpc.frictionless.frictionless.load_data: Loading data.
+2026-12-11 12:47:47,051 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -12827,13 +12827,13 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:28,727 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b25010.
-2026-12-10 23:19:28,727 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Building request URL and parameters.
-2026-12-10 23:19:29,909 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
-2026-12-10 23:19:29,909 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
-2026-12-10 23:19:29,909 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B25010)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
-2026-12-10 23:19:29,909 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010._fetch_group: Fetching group(B25010) — all variables, no limit.
-2026-12-10 23:19:31,038 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.melt: Melting data to long format.
+<pre>2026-12-11 12:47:49,625 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b25010.
+2026-12-11 12:47:49,625 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Building request URL and parameters.
+2026-12-11 12:47:50,680 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
+2026-12-11 12:47:50,681 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
+2026-12-11 12:47:50,683 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B25010)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
+2026-12-11 12:47:50,685 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010._fetch_group: Fetching group(B25010) — all variables, no limit.
+2026-12-11 12:47:51,874 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.melt: Melting data to long format.
 </pre>
 </div>
 </div>
@@ -12871,11 +12871,11 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:31,890 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b25010.long.csv.
-2026-12-10 23:19:31,907 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b25010.schema.yaml.
-2026-12-10 23:19:31,907 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.define_schema: Defining schema for acs/acs5 / 2024 / B25010.
-2026-12-10 23:19:31,935 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b25010.resource.yaml.
-2026-12-10 23:19:32,001 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Save complete and resource validated.
+<pre>2026-12-11 12:47:52,634 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b25010.long.csv.
+2026-12-11 12:47:52,641 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b25010.schema.yaml.
+2026-12-11 12:47:52,641 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.define_schema: Defining schema for acs/acs5 / 2024 / B25010.
+2026-12-11 12:47:52,673 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b25010.resource.yaml.
+2026-12-11 12:47:52,721 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25010.save: Save complete and resource validated.
 </pre>
 </div>
 </div>
@@ -13533,18 +13533,18 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:33,234 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b25002.
-2026-12-10 23:19:33,234 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Building request URL and parameters.
-2026-12-10 23:19:34,278 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
-2026-12-10 23:19:34,294 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
-2026-12-10 23:19:34,294 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B25002)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
-2026-12-10 23:19:34,294 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002._fetch_group: Fetching group(B25002) — all variables, no limit.
-2026-12-10 23:19:35,431 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.melt: Melting data to long format.
-2026-12-10 23:19:36,334 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b25002.long.csv.
-2026-12-10 23:19:36,348 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b25002.schema.yaml.
-2026-12-10 23:19:36,348 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.define_schema: Defining schema for acs/acs5 / 2024 / B25002.
-2026-12-10 23:19:36,364 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b25002.resource.yaml.
-2026-12-10 23:19:36,411 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Save complete and resource validated.
+<pre>2026-12-11 12:47:53,860 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b25002.
+2026-12-11 12:47:53,860 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Building request URL and parameters.
+2026-12-11 12:47:54,954 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
+2026-12-11 12:47:54,956 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
+2026-12-11 12:47:54,958 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B25002)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
+2026-12-11 12:47:54,959 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002._fetch_group: Fetching group(B25002) — all variables, no limit.
+2026-12-11 12:47:56,151 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.melt: Melting data to long format.
+2026-12-11 12:47:56,925 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b25002.long.csv.
+2026-12-11 12:47:56,941 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b25002.schema.yaml.
+2026-12-11 12:47:56,941 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.define_schema: Defining schema for acs/acs5 / 2024 / B25002.
+2026-12-11 12:47:56,957 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b25002.resource.yaml.
+2026-12-11 12:47:57,011 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b25002.save: Save complete and resource validated.
 </pre>
 </div>
 </div>
@@ -14241,18 +14241,18 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:37,574 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b23025.
-2026-12-10 23:19:37,574 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Building request URL and parameters.
-2026-12-10 23:19:38,716 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
-2026-12-10 23:19:38,718 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
-2026-12-10 23:19:38,720 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B23025)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
-2026-12-10 23:19:38,720 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025._fetch_group: Fetching group(B23025) — all variables, no limit.
-2026-12-10 23:19:40,049 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.melt: Melting data to long format.
-2026-12-10 23:19:40,903 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b23025.long.csv.
-2026-12-10 23:19:40,903 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b23025.schema.yaml.
-2026-12-10 23:19:40,903 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.define_schema: Defining schema for acs/acs5 / 2024 / B23025.
-2026-12-10 23:19:40,919 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b23025.resource.yaml.
-2026-12-10 23:19:40,982 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Save complete and resource validated.
+<pre>2026-12-11 12:47:58,066 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Initializing CensusAPI for census-acs-acs5-2024-county-region15-b23025.
+2026-12-11 12:47:58,067 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Building request URL and parameters.
+2026-12-11 12:47:59,042 | INFO | morpc_census.geos.geoinfo_from_scope_sumlevel: SumLevel 'county' specified for scope 'region15'.
+2026-12-11 12:47:59,045 | WARNING | morpc_census.geos.geoinfo_from_scope_sumlevel: Scope 'region15' is already at 'county'; using scope parameters directly.
+2026-12-11 12:47:59,050 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.__init__: Fetching data from https://api.census.gov/data/2024/acs/acs5? with params {'get': 'group(B23025)', 'for': 'county:041, 045, 047, 049, 073, 083, 089, 091, 097, 101, 117, 127, 129, 141, 159', 'in': 'state:39'}.
+2026-12-11 12:47:59,054 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025._fetch_group: Fetching group(B23025) — all variables, no limit.
+2026-12-11 12:48:00,298 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.melt: Melting data to long format.
+2026-12-11 12:48:01,028 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing data to input_data\census-acs-acs5-2024-county-region15-b23025.long.csv.
+2026-12-11 12:48:01,031 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing schema to input_data\census-acs-acs5-2024-county-region15-b23025.schema.yaml.
+2026-12-11 12:48:01,031 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.define_schema: Defining schema for acs/acs5 / 2024 / B23025.
+2026-12-11 12:48:01,043 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Writing resource to input_data\census-acs-acs5-2024-county-region15-b23025.resource.yaml.
+2026-12-11 12:48:01,101 | INFO | morpc_census.api.CensusAPI.census-acs-acs5-2024-county-region15-b23025.save: Save complete and resource validated.
 </pre>
 </div>
 </div>
@@ -15102,7 +15102,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:41,227 | INFO | __main__.&lt;module&gt;: No null values detected.
+<pre>2026-12-11 12:48:01,412 | INFO | __main__.&lt;module&gt;: No null values detected.
 </pre>
 </div>
 </div>
@@ -15370,7 +15370,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:41,287 | INFO | __main__.&lt;module&gt;: Required variables are available for all counties.
+<pre>2026-12-11 12:48:01,477 | INFO | __main__.&lt;module&gt;: Required variables are available for all counties.
 </pre>
 </div>
 </div>
@@ -16441,7 +16441,7 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:41,578 | INFO | __main__.&lt;module&gt;: Required variables are available for all counties.
+<pre>2026-12-11 12:48:01,717 | INFO | __main__.&lt;module&gt;: Required variables are available for all counties.
 </pre>
 </div>
 </div>
@@ -17554,14 +17554,14 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:41,901 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION15
-2026-12-10 23:19:41,942 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION10
-2026-12-10 23:19:41,967 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION7
-2026-12-10 23:19:41,999 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONCEDS
-2026-12-10 23:19:42,025 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONCORPO
-2026-12-10 23:19:42,047 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONONECBUS
-2026-12-10 23:19:42,077 | INFO | __main__.&lt;module&gt;: Summarizing projections for region CBSA
-2026-12-10 23:19:42,095 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONFRADEL
+<pre>2026-12-11 12:48:02,056 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION15
+2026-12-11 12:48:02,113 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION10
+2026-12-11 12:48:02,126 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGION7
+2026-12-11 12:48:02,142 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONCEDS
+2026-12-11 12:48:02,174 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONCORPO
+2026-12-11 12:48:02,192 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONONECBUS
+2026-12-11 12:48:02,219 | INFO | __main__.&lt;module&gt;: Summarizing projections for region CBSA
+2026-12-11 12:48:02,241 | INFO | __main__.&lt;module&gt;: Summarizing projections for region REGIONFRADEL
 </pre>
 </div>
 </div>
@@ -18105,7 +18105,7 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:42,301 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:48:02,401 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -18553,14 +18553,14 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:42,476 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
-2026-12-10 23:19:42,476 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-county-controls-wide.schema.yaml
-2026-12-10 23:19:42,476 | INFO | morpc.frictionless.frictionless.create_resource: Name not specified. Using placeholder value derived from data filename: morpc-county-controls-wide
-2026-12-10 23:19:42,476 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
-2026-12-10 23:19:42,484 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-county-controls-wide.resource.yaml
-2026-12-10 23:19:42,558 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
-2026-12-10 23:19:42,558 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:42,766 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+<pre>2026-12-11 12:48:02,573 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
+2026-12-11 12:48:02,575 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-county-controls-wide.schema.yaml
+2026-12-11 12:48:02,575 | INFO | morpc.frictionless.frictionless.create_resource: Name not specified. Using placeholder value derived from data filename: morpc-county-controls-wide
+2026-12-11 12:48:02,575 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
+2026-12-11 12:48:02,575 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-county-controls-wide.resource.yaml
+2026-12-11 12:48:02,629 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
+2026-12-11 12:48:02,629 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:48:02,807 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
 </pre>
 </div>
 </div>
@@ -18742,7 +18742,7 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:42,943 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
+<pre>2026-12-11 12:48:02,942 | INFO | morpc.frictionless.frictionless.cast_field_types: handleMissingValues set to True, converting [''] to np.nan
 </pre>
 </div>
 </div>
@@ -19033,14 +19033,14 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:43,331 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
-2026-12-10 23:19:43,332 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-county-controls-long.schema.yaml
-2026-12-10 23:19:43,332 | INFO | morpc.frictionless.frictionless.create_resource: Name not specified. Using placeholder value derived from data filename: morpc-county-controls-long
-2026-12-10 23:19:43,334 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
-2026-12-10 23:19:43,363 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-county-controls-long.resource.yaml
-2026-12-10 23:19:43,384 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
-2026-12-10 23:19:43,384 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
-2026-12-10 23:19:45,824 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
+<pre>2026-12-11 12:48:03,229 | INFO | morpc.frictionless.frictionless.create_resource: Format not specified. Using format derived from data file extension: csv
+2026-12-11 12:48:03,229 | INFO | morpc.frictionless.frictionless.create_resource: morpc.frictionless.create_resource | INFO | Schema path not specified. Using path derived from data file path: morpc-county-controls-long.schema.yaml
+2026-12-11 12:48:03,229 | INFO | morpc.frictionless.frictionless.create_resource: Name not specified. Using placeholder value derived from data filename: morpc-county-controls-long
+2026-12-11 12:48:03,229 | INFO | morpc.frictionless.frictionless.create_resource: Sources not specified. No source information will be included in the resource.
+2026-12-11 12:48:03,256 | INFO | morpc.frictionless.frictionless.create_resource: Writing Frictionless Resource file to output_data\morpc-county-controls-long.resource.yaml
+2026-12-11 12:48:03,276 | INFO | morpc.frictionless.frictionless.create_resource: Validating resource on disk.
+2026-12-11 12:48:03,277 | INFO | morpc.frictionless.frictionless.validate_resource: Validating resource on disk including data and schema (if applicable). This may take some time.
+2026-12-11 12:48:04,912 | INFO | morpc.frictionless.frictionless.validate_resource: Resource is valid
 </pre>
 </div>
 </div>
@@ -19115,232 +19115,9 @@ reference_period: [2025, 2030, 2035, 2040, 2045, 2050, 2055]
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedText jp-OutputArea-output" data-mime-type="text/plain" tabindex="0">
-<pre>2026-12-10 23:19:45,851 | INFO | __main__.&lt;module&gt;: Exporting notebook to HTML format
+<pre>2026-12-11 12:48:04,922 | INFO | __main__.&lt;module&gt;: Exporting notebook to HTML format
+morpc.notebook_to_html | INFO | Notebook path was not specified. Using path of calling notebook.
 </pre>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=a450602c-7ff0-4ec5-afe7-4dcf04f87847">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="Produce-charts-(move-to--profile?)">Produce charts (move to -profile?)<a class="anchor-link" href="#Produce-charts-(move-to--profile?)">¶</a></h2>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=2ac93eb2-7562-41f3-9551-9a17ba15d6e3">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Households">Households<a class="anchor-link" href="#Households">¶</a></h3>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=10022c0c-283c-4d19-8be4-b03536194e22">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">morpc</span><span class="o">.</span><span class="n">CONST_REGIONS</span><span class="p">[</span><span class="s2">"CORPO Region"</span><span class="p">]</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c2042e4d-0fc4-4d02-9d2c-bae1d5cbd9e4">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">corpoHHFuture</span> <span class="o">=</span> <span class="n">outputWide</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
-<span class="n">corpoHHFuture</span> <span class="o">=</span> <span class="n">corpoHHFuture</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">corpoHHFuture</span><span class="p">[</span><span class="s2">"name"</span><span class="p">]</span><span class="o">.</span><span class="n">str</span><span class="o">.</span><span class="n">contains</span><span class="p">(</span><span class="s2">"CORPO"</span><span class="p">)]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-<span class="n">corpoHHFuture</span> <span class="o">=</span> <span class="n">corpoHHFuture</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">items</span><span class="o">=</span><span class="p">[</span><span class="s2">"scenario"</span><span class="p">,</span><span class="s2">"reference_period"</span><span class="p">,</span><span class="s2">"hh"</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="s2">"columns"</span><span class="p">)</span>
-<span class="n">corpoHHFuture</span> <span class="o">=</span> <span class="n">corpoHHFuture</span><span class="o">.</span><span class="n">pivot</span><span class="p">(</span><span class="n">index</span><span class="o">=</span><span class="s2">"reference_period"</span><span class="p">,</span> <span class="n">columns</span><span class="o">=</span><span class="s2">"scenario"</span><span class="p">,</span> <span class="n">values</span><span class="o">=</span><span class="s2">"hh"</span><span class="p">)</span>
-<span class="n">corpoHHFuture</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=17f2ccf4-fb8e-41fe-8bc8-795060a8bae7">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h3 id="Jobs">Jobs<a class="anchor-link" href="#Jobs">¶</a></h3>
-</div>
-</div>
-</div>
-</div>
-<div class="jp-Cell jp-MarkdownCell jp-Notebook-cell" id="cell-id=cc18f788-846b-46d3-b48d-b50e653a1a53">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
-</div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-<h2 id="DELETE">DELETE<a class="anchor-link" href="#DELETE">¶</a></h2>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=248ef47a-f117-4893-9cde-29f139855e08">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="p">(</span><span class="n">new</span><span class="p">,</span> <span class="n">newResource</span><span class="p">,</span> <span class="n">newSchema</span><span class="p">)</span> <span class="o">=</span> <span class="n">morpc</span><span class="o">.</span><span class="n">frictionless</span><span class="o">.</span><span class="n">load_data</span><span class="p">(</span><span class="s2">"./output_data/morpc-county-controls-wide.resource.yaml"</span><span class="p">)</span>
-<span class="n">new</span> <span class="o">=</span> <span class="n">new</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="n">newSchema</span><span class="o">.</span><span class="n">primary_key</span><span class="p">)</span>
-<span class="p">(</span><span class="n">old</span><span class="p">,</span> <span class="n">oldResource</span><span class="p">,</span> <span class="n">oldSchema</span><span class="p">)</span> <span class="o">=</span> <span class="n">morpc</span><span class="o">.</span><span class="n">frictionless</span><span class="o">.</span><span class="n">load_data</span><span class="p">(</span><span class="s2">"./output_data/old/morpc-county-controls-wide.resource.yaml"</span><span class="p">)</span>
-<span class="n">old</span> <span class="o">=</span> <span class="n">old</span><span class="o">.</span><span class="n">set_index</span><span class="p">(</span><span class="n">oldSchema</span><span class="o">.</span><span class="n">primary_key</span><span class="p">)</span>
-<span class="c1">#old = old.rename(columns=(lambda x:f'{x}_old'))</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=611f37ae-8156-44ad-8877-4133a1b6c367">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">compare</span> <span class="o">=</span> <span class="p">(</span><span class="n">new</span><span class="o">-</span><span class="n">old</span><span class="p">)</span><span class="o">/</span><span class="n">old</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=c237160e-4ed1-483d-bb5f-2fad74818010">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">rowSum</span> <span class="o">=</span> <span class="n">compare</span><span class="o">.</span><span class="n">sum</span><span class="p">(</span><span class="n">axis</span><span class="o">=</span><span class="s2">"index"</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=e31023f1-9ef2-4b9e-b06a-434b003453bf">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">compare</span><span class="p">[</span><span class="s2">"jobs"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">()</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=0b6a7e9b-17f7-4eab-bcba-1a10c4136c39">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">compare</span> <span class="o">=</span> <span class="n">new</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="n">old</span><span class="p">)</span>
-<span class="n">compare</span><span class="p">[</span><span class="s1">'diff'</span><span class="p">]</span> <span class="o">=</span> <span class="n">compare</span><span class="p">[</span><span class="s1">'jobs'</span><span class="p">]</span> <span class="o">-</span> <span class="n">compare</span><span class="p">[</span><span class="s1">'jobs_old'</span><span class="p">]</span>
-<span class="n">compare</span><span class="p">[</span><span class="s1">'diff_pct'</span><span class="p">]</span> <span class="o">=</span> <span class="n">compare</span><span class="p">[</span><span class="s1">'diff'</span><span class="p">]</span> <span class="o">/</span> <span class="n">compare</span><span class="p">[</span><span class="s1">'jobs_old'</span><span class="p">]</span>
-<span class="n">compare</span><span class="p">[</span><span class="s1">'diff_pct'</span><span class="p">]</span> <span class="o">=</span> <span class="n">compare</span><span class="p">[</span><span class="s1">'diff_pct'</span><span class="p">]</span><span class="o">.</span><span class="n">replace</span><span class="p">([</span><span class="n">np</span><span class="o">.</span><span class="n">nan</span><span class="p">,</span> <span class="n">np</span><span class="o">.</span><span class="n">inf</span><span class="p">],</span> <span class="mi">0</span><span class="p">)</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=b26f5e5a-34b2-47b6-9e48-794370dcffec">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">median</span> <span class="o">=</span> <span class="n">compare</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span><span class="o">.</span><span class="n">reset_index</span><span class="p">()</span>
-<span class="n">median</span> <span class="o">=</span> <span class="n">median</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">median</span><span class="p">[</span><span class="s1">'scenario'</span><span class="p">]</span> <span class="o">==</span> <span class="s1">'50th percentile migration'</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="s1">'scenario'</span><span class="p">)</span>
-<span class="n">median</span> <span class="o">=</span> <span class="n">median</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">median</span><span class="p">[</span><span class="s1">'sumlevel'</span><span class="p">]</span> <span class="o">==</span> <span class="s1">'050'</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span><span class="o">.</span><span class="n">drop</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="s1">'sumlevel'</span><span class="p">)</span>
-<span class="n">median</span> <span class="o">=</span> <span class="n">median</span><span class="o">.</span><span class="n">filter</span><span class="p">(</span><span class="n">items</span><span class="o">=</span><span class="p">[</span><span class="s1">'geoidfq'</span><span class="p">,</span><span class="s1">'name'</span><span class="p">,</span><span class="s1">'reference_period'</span><span class="p">,</span><span class="s1">'jobs'</span><span class="p">,</span><span class="s1">'jobs_old'</span><span class="p">,</span><span class="s1">'diff'</span><span class="p">,</span><span class="s1">'diff_pct'</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="s2">"columns"</span><span class="p">)</span>
-<span class="n">median</span><span class="o">.</span><span class="n">head</span><span class="p">()</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=d3495818-992e-4ec1-8101-d2821565c52b">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">firstTime</span> <span class="o">=</span> <span class="kc">True</span>
-<span class="k">for</span> <span class="n">county</span> <span class="ow">in</span> <span class="n">median</span><span class="p">[</span><span class="s1">'name'</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">():</span>
-    <span class="n">thisCounty</span> <span class="o">=</span> <span class="n">median</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">median</span><span class="p">[</span><span class="s1">'name'</span><span class="p">]</span> <span class="o">==</span> <span class="n">county</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">thisCounty</span><span class="p">[</span><span class="s2">"diff"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">())</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="n">temp</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s2">"diff"</span><span class="p">:</span><span class="n">county</span><span class="p">})</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="n">temp</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"int"</span><span class="p">)</span>
-    <span class="k">if</span><span class="p">(</span><span class="n">firstTime</span><span class="p">):</span>
-        <span class="n">diffs</span> <span class="o">=</span> <span class="n">temp</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-        <span class="n">firstTime</span> <span class="o">=</span> <span class="kc">False</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="n">diffs</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">diffs</span><span class="p">,</span> <span class="n">temp</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="s2">"columns"</span><span class="p">)</span>
-<span class="n">diffs</span> <span class="o">=</span> <span class="n">diffs</span><span class="o">.</span><span class="n">transpose</span><span class="p">()</span>
-<span class="n">diffs</span>
-</pre></div>
-</div>
-</div>
-</div>
-</div>
-</div><div class="jp-Cell jp-CodeCell jp-Notebook-cell jp-mod-noOutputs" id="cell-id=35caaf01-0a73-414a-8b52-5af702caf3be">
-<div class="jp-Cell-inputWrapper" tabindex="0">
-<div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
-</div>
-<div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
-<div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
-<div class="cm-editor cm-s-jupyter">
-<div class="highlight hl-ipython3"><pre><span></span><span class="n">firstTime</span> <span class="o">=</span> <span class="kc">True</span>
-<span class="k">for</span> <span class="n">county</span> <span class="ow">in</span> <span class="n">median</span><span class="p">[</span><span class="s1">'name'</span><span class="p">]</span><span class="o">.</span><span class="n">unique</span><span class="p">():</span>
-    <span class="n">thisCounty</span> <span class="o">=</span> <span class="n">median</span><span class="o">.</span><span class="n">loc</span><span class="p">[</span><span class="n">median</span><span class="p">[</span><span class="s1">'name'</span><span class="p">]</span> <span class="o">==</span> <span class="n">county</span><span class="p">]</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">DataFrame</span><span class="p">(</span><span class="n">thisCounty</span><span class="p">[</span><span class="s2">"diff_pct"</span><span class="p">]</span><span class="o">.</span><span class="n">describe</span><span class="p">())</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="n">temp</span><span class="o">.</span><span class="n">rename</span><span class="p">(</span><span class="n">columns</span><span class="o">=</span><span class="p">{</span><span class="s2">"diff_pct"</span><span class="p">:</span><span class="n">county</span><span class="p">})</span>
-    <span class="n">temp</span> <span class="o">=</span> <span class="p">(</span><span class="n">temp</span><span class="o">*</span><span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">round</span><span class="p">(</span><span class="mi">0</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"int"</span><span class="p">)</span>
-    <span class="k">if</span><span class="p">(</span><span class="n">firstTime</span><span class="p">):</span>
-        <span class="n">diffpercents</span> <span class="o">=</span> <span class="n">temp</span><span class="o">.</span><span class="n">copy</span><span class="p">()</span>
-        <span class="n">firstTime</span> <span class="o">=</span> <span class="kc">False</span>
-    <span class="k">else</span><span class="p">:</span>
-        <span class="n">diffpercents</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">concat</span><span class="p">([</span><span class="n">diffpercents</span><span class="p">,</span> <span class="n">temp</span><span class="p">],</span> <span class="n">axis</span><span class="o">=</span><span class="s2">"columns"</span><span class="p">)</span>
-<span class="n">diffpercents</span> <span class="o">=</span> <span class="n">diffpercents</span><span class="o">.</span><span class="n">transpose</span><span class="p">()</span>
-<span class="n">diffpercents</span><span class="p">[</span><span class="s1">'count'</span><span class="p">]</span> <span class="o">=</span> <span class="p">(</span><span class="n">diffpercents</span><span class="p">[</span><span class="s1">'count'</span><span class="p">]</span> <span class="o">/</span> <span class="mi">100</span><span class="p">)</span><span class="o">.</span><span class="n">astype</span><span class="p">(</span><span class="s2">"int"</span><span class="p">)</span>
-<span class="n">diffpercents</span>
-</pre></div>
 </div>
 </div>
 </div>
